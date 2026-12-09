@@ -1,4 +1,4 @@
-# MOVO — Move anything. Like Uber.
+# MOVO — Move anything.
 
 A working prototype of **MOVO**: an Uber-style marketplace for moving furniture, hardware,
 rubble and big packages. Customers post a job, set their own budget, nearby drivers send their
